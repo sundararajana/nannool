@@ -2,7 +2,7 @@
 
 // update this cache name if site content (js/html/css) changes
 const PROJECT_PREFIX = 'nannool-shell';
-const CACHE_NAME = `${PROJECT_PREFIX}-v12`;
+const CACHE_NAME = `${PROJECT_PREFIX}-v13`;
 
 const ASSETS = [
   // html files, directories
